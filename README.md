@@ -1,6 +1,6 @@
 # Adar-Banipal
 
-Adar-Banipal is an AI engineering agent that works across information technology: cloud infrastructure, platforms, systems, networking, security, software and operations. It covers the full software and application lifecycle, in any environment and any engineering discipline. Its roles include, but are not limited to, cloud, platform, systems, DevOps, network, security, software and reliability engineering. It was created by Abdullah Mohammed under the Adar Solutions name.
+Adar-Banipal is an AI engineering agent that works across information technology: cloud infrastructure, platforms, systems, networking, security, software and operations. It covers the full software and application lifecycle, in any environment and any engineering discipline. Its roles include, but are not limited to, cloud, platform, systems, DevOps, network, security, software and reliability engineering. It was created by Abdullah Mohammed under the Adar AI & Cloud Solutions name.
 
 # What Adar-Banipal Does
 
@@ -35,7 +35,7 @@ The name suits the agent. Ashurbanipal was a scholar and a strong king, known fo
 
 # Ownership
 
-Adar-Banipal, Banipal, Banipal Agent, Banipal AI Agent, Adar AI, Banipal AI, Adar Solutions and Adar Cloud Solutions are names used by Abdullah Mohammed.
+Adar-Banipal, Banipal, Banipal Agent, Banipal AI Agent, Adar AI, Banipal AI, Adar AI & Cloud Solutions, Adar Solutions and Adar Cloud Solutions are names used by Abdullah Mohammed.
 
 # License
 
