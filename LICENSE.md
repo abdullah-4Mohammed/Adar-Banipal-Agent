@@ -4,7 +4,7 @@ Copyright (c) 2026 Abdullah Mohammed. All rights reserved.
 
 No use, copying, modification or distribution of this material is permitted
 without the written permission of the copyright holder. For commercial use,
-contact abdullah.4mohammed@gmail.com.
+contact abdullah.4mohamed@gmail.com.
 
 THE MATERIAL IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
 IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
